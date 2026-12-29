@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 40 24% 97%;
+        --foreground: 158 28% 12%;
+        --card: 0 0% 100%;
+        --card-foreground: 158 28% 12%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 158 28% 12%;
+        --primary: 156 32% 19%;
+        --primary-foreground: 42 28% 97%;
+        --primary-glow: 40 42% 58%;
+        --secondary: 42 18% 92%;
+        --secondary-foreground: 158 28% 14%;
+        --muted: 42 15% 94%;
+        --muted-foreground: 155 10% 36%;
+        --accent: 40 30% 88%;
+        --accent-foreground: 158 28% 14%;
+        --hero: 158 32% 13%;
+        --hero-foreground: 42 28% 97%;
+        --destructive: 4 46% 42%;
+        --destructive-foreground: 42 28% 97%;
+        --border: 40 14% 86%;
+        --input: 40 14% 86%;
+        --ring: 156 32% 19%;
+        --radius: 0.75rem;
+        --sidebar-background: 40 24% 97%;
+        --sidebar-foreground: 158 28% 12%;
+        --sidebar-primary: 156 32% 19%;
+        --sidebar-primary-foreground: 42 28% 97%;
+        --sidebar-accent: 40 30% 88%;
+        --sidebar-accent-foreground: 158 28% 14%;
+        --sidebar-border: 40 14% 86%;
+        --sidebar-ring: 156 32% 19%;
+
+        --gradient-hero: linear-gradient(135deg, hsl(158 32% 12%), hsl(156 28% 20%));
+        --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(40 20% 97%));
+        --gradient-overlay: linear-gradient(180deg, hsla(158, 30%, 9%, 0.42), hsla(158, 30%, 9%, 0.68));
+
+        --shadow-warm: 0 10px 30px -10px hsla(158, 28%, 12%, 0.09);
+        --shadow-card: 0 4px 20px -4px hsla(158, 28%, 12%, 0.06);
+        --shadow-hover: 0 20px 40px -12px hsla(158, 28%, 12%, 0.14);
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --background: 158 24% 6%;
+            --foreground: 42 22% 94%;
+            --card: 158 20% 10%;
+            --card-foreground: 42 22% 94%;
+            --popover: 158 20% 11%;
+            --popover-foreground: 42 22% 94%;
+            --primary: 40 44% 63%;
+            --primary-foreground: 158 32% 8%;
+            --primary-glow: 40 48% 70%;
+            --secondary: 156 18% 15%;
+            --secondary-foreground: 42 22% 93%;
+            --muted: 158 18% 13%;
+            --muted-foreground: 40 10% 66%;
+            --accent: 156 20% 19%;
+            --accent-foreground: 42 22% 95%;
+            --hero: 158 30% 11%;
+            --hero-foreground: 42 26% 96%;
+            --destructive: 4 46% 42%;
+            --destructive-foreground: 42 26% 96%;
+            --border: 156 14% 20%;
+            --input: 156 14% 20%;
+            --ring: 40 44% 63%;
+            --radius: 0.75rem;
+            --sidebar-background: 158 24% 6%;
+            --sidebar-foreground: 42 22% 94%;
+            --sidebar-primary: 40 44% 63%;
+            --sidebar-primary-foreground: 158 32% 8%;
+            --sidebar-accent: 156 20% 19%;
+            --sidebar-accent-foreground: 42 22% 95%;
+            --sidebar-border: 156 14% 20%;
+            --sidebar-ring: 40 44% 63%;
+
+            --gradient-hero: linear-gradient(135deg, hsl(158 30% 10%), hsl(156 26% 17%));
+            --gradient-card: linear-gradient(180deg, hsl(158 20% 11%), hsl(158 20% 9%));
+            --gradient-overlay: linear-gradient(180deg, hsla(158, 32%, 5%, 0.48), hsla(158, 32%, 5%, 0.72));
+
+            --shadow-warm: 0 10px 30px -10px hsla(0, 0%, 0%, 0.35);
+            --shadow-card: 0 4px 20px -4px hsla(0, 0%, 0%, 0.28);
+            --shadow-hover: 0 20px 40px -12px hsla(0, 0%, 0%, 0.45);
+        }
+    }
+
+    * {
+        @apply border-border;
+        transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
